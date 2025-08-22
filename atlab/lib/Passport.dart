@@ -1,6 +1,7 @@
 
 
 
+import 'package:atlab/webViewPage.dart';
 import 'package:flutter/material.dart';
 import 'package:atlab/Web%20view.dart';
 
@@ -12,23 +13,23 @@ class CheckPassport extends StatefulWidget {
 }
 
 class _CheckPassportState extends State<CheckPassport> {
-  @override
-  Future<void>LaunchLink(String Link)async
-  {
-    Navigator.push(context, MaterialPageRoute(builder: (context)=>WebView(Ur: Link)));
-
+  void launchLink(String link) {
+    Navigator.push(
+      context,
+      MaterialPageRoute(builder: (context) => WebViewPage(url: link)),
+    );
   }
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Colors.black,
-        title: Text("Passport",style: TextStyle(fontSize: 30,color: Colors.white),),
+        title: Text("Passport",style: TextStyle(fontSize: 20,color: Colors.white),),
         leading:IconButton(
           onPressed: ()
           {
             Navigator.pop(context);
           },
-          icon: Icon(Icons.arrow_back,size: 30,color: Colors.white,),
+          icon: Icon(Icons.arrow_back,size: 25,color: Colors.white,),
         ),
       ),
       body:Container(
@@ -55,7 +56,7 @@ class _CheckPassportState extends State<CheckPassport> {
       child: GestureDetector(
         onTap: ()
         {
-          LaunchLink(Launch_Link);
+          launchLink(Launch_Link);
         },
         child: Container(
             width: double.infinity,

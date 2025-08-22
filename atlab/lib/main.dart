@@ -10,6 +10,7 @@ import 'package:atlab/SUIGAS.dart';
 import 'package:atlab/SimDataPage.dart';
 import 'package:atlab/TrackingParsel.dart';
 import 'package:atlab/VehicleVerification.dart';
+import 'package:atlab/splashScreen.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 
@@ -28,8 +29,9 @@ class _MyApp extends State<MyApp> {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
       home: Scaffold(
-        body:Home(),
+        body:Splashscreen(),
       ),
     );
   }

@@ -35,7 +35,7 @@ class _Home extends State<Home> {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Colors.black,
-        title: Text("One Tap Service",style: TextStyle(fontSize: 30,color: Colors.white),),
+        title: Text("One Tap Service",style: TextStyle(fontSize: 20,color: Colors.white),),
 
           actions: [
             Container(
@@ -111,21 +111,21 @@ class _Home extends State<Home> {
                 SizedBox(height: 20,),
                 _makeContainer("Asset/Images/Driving Licese.png" ,"Driving License",DrivingLicense(),Colors.black),
                 SizedBox(height: 20,),
-                _makeContainer("Asset/Images/Police3.png","Online FIR",OnlineFire(),Colors.black),
+                _makeContainer("Asset/Images/online fir.jpg","Online FIR",OnlineFire(),Colors.black),
                 SizedBox(height: 20,),
-                _makeContainer("Asset/Images/Tax.png.jpg","NTN Inquiry",CheckFBR(),Colors.black),
+                _makeContainer("Asset/Images/ntn.png","NTN Inquiry",CheckFBR(),Colors.black),
                 SizedBox(height: 20,),
                 _makeContainer("Asset/Images/Vehicle.png.png","Vehicle Verification",CheckVehicleverification(),Colors.black),
                 SizedBox(height: 20,),
                 _makeContainer("Asset/Images/Passport 2.jpg","Passport Inquiry",CheckPassport(),Colors.black),
                 SizedBox(height: 20,),
-                _makeContainer("Asset/Images/ElectricPng.png","Electricity Bill",ElectricityBill(),Colors.black),
+                _makeContainer("Asset/Images/ElectricBill.jpg","Electricity Bill",ElectricityBill(),Colors.black),
                 SizedBox(height: 20,),
-                _makeContainer("Asset/Images/Suigas.png.png","Sui Gas Bill",SuigasBill(),Colors.black),
+                _makeContainer("Asset/Images/Suigas.jpg","Sui Gas Bill",SuigasBill(),Colors.black),
                 SizedBox(height: 20,),
-                _makeContainer("Asset/Images/Internet2.jpg","PTCL",PtclBill(),Colors.black),
+                _makeContainer("Asset/Images/ptcl.jpg","PTCL",PtclBill(),Colors.black),
                 SizedBox(height: 20,),
-                _makeContainer("Asset/Images/Track.png.jpg","Package Tracking",CheckTrackingparsel(),Colors.black),
+                _makeContainer("Asset/Images/package tracking.jpg","Package Tracking",CheckTrackingparsel(),Colors.black),
               ],
             ),
           ),
@@ -141,7 +141,7 @@ class _Home extends State<Home> {
         Navigator.push(context, MaterialPageRoute(builder: (context)=>TargetPage));
       },
      child: SizedBox(
-       height: 250,
+       height: 300,
        width:double.infinity,
        child: Card(
          elevation: 10,
@@ -153,17 +153,18 @@ class _Home extends State<Home> {
          child: Column(
            children: [
              Container(
-               height: 200,
+               height: 250,
                width: double.infinity,
                decoration: BoxDecoration(
                  image: DecorationImage(
                      image: AssetImage(ImagePath),
-                   fit: BoxFit.cover
+                   fit: BoxFit.fill
                  )
                ),
              ),
              Expanded(
                child: Container(
+                 padding: EdgeInsets.symmetric(horizontal: 10),
                  width: double.infinity,
                  color: Colors.black,
                    child:Text(ImageTitle,style: TextStyle(fontSize: 25,fontWeight: FontWeight.bold,color: Colors.white),)

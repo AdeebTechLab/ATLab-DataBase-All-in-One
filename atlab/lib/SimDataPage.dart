@@ -1,4 +1,5 @@
 
+import 'package:atlab/webViewPage.dart';
 import 'package:flutter/material.dart';
 import 'package:atlab/Web%20view.dart';
 
@@ -10,24 +11,23 @@ class SimData extends StatefulWidget {
 }
 
 class _SimDataState extends State<SimData> {
-  @override
-
-  Future<void>LaunchLink(String Link)async
-  {
-    Navigator.push(context, MaterialPageRoute(builder: (context)=>WebView(Ur: Link)));
-
+  void launchLink(String link) {
+    Navigator.push(
+      context,
+      MaterialPageRoute(builder: (context) => WebViewPage(url: link)),
+    );
   }
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Colors.black,
-        title: Text("Sim Data",style: TextStyle(fontSize: 30,color: Colors.white),),
+        title: Text("Sim Data",style: TextStyle(fontSize: 20,color: Colors.white),),
         leading:IconButton(
           onPressed: ()
           {
             Navigator.pop(context);
           },
-          icon: Icon(Icons.arrow_back,size: 30,color: Colors.white,),
+          icon: Icon(Icons.arrow_back,size: 25,color: Colors.white,),
         ),
       ),
       body:Container(
@@ -40,9 +40,9 @@ class _SimDataState extends State<SimData> {
           children: [
 
             SizedBox(height: 20,),
-            _makeContainer('https://livetrackeresim.com/','Sim DataBase No.1','Asset/Images/Sim1.jpg',Colors.black),
+            _makeContainer('https://livetrackeresim.com/','Find Owner Name No:1 Server:1','Asset/Images/Sim2.jpg',Colors.black),
             SizedBox(height: 20,),
-            _makeContainer('https://cnic.sims.pk/', 'Register Sim on CNIC','Asset/Images/Sim2.png',Colors.black)
+            _makeContainer('https://cnic.sims.pk/', 'Register Sim on CNIC Server:2','Asset/Images/Sim1.jpg',Colors.black)
 
           ],
         ),
@@ -56,7 +56,7 @@ class _SimDataState extends State<SimData> {
       child: GestureDetector(
         onTap: ()
         {
-          LaunchLink(Launch_Link);
+          launchLink(Launch_Link);
         },
         child: Container(
             width: double.infinity,
@@ -83,7 +83,7 @@ class _SimDataState extends State<SimData> {
 
                 ),
                 SizedBox(width: 20,),
-                Text(Title,style: TextStyle(fontSize: 20,color: BorderColor,fontWeight: FontWeight.bold),),
+                Text(Title,style: TextStyle(fontSize: 12,color: BorderColor,fontWeight: FontWeight.bold),),
                 Spacer(),
                 Container(
                   height: 80,
